@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.zakariaip275_spec.twa",
+        "sha256_cert_fingerprints": ["36:64:41:66:CD:50:48:46:E4:6D:95:38:6E:58:B8:06:84:F5:63:87:35:17:42:72:53:97:F8:DE:A5:A5:2E:88"]
+      }
+    }]
